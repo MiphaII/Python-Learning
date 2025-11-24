@@ -1,4 +1,4 @@
-# 🐍 My Python Learning Journey
+## My Python Learning Journey
 
 Welcome to my personal Python portfolio!
 This repository documents my progression in Computer Science at **EPITA** (Bachelor of CS), starting with the fundamentals of programming.
@@ -14,7 +14,7 @@ I organize my work by topic to keep things clean. Currently, this repo contains:
   - `insurance_calculator.py`: A complex logic system to determine insurance tiers based on user input.
 - **`04_Data_Structures/`** : Working with Lists, Tuples, Slicing, and Matrices (Lists of Lists).
 
-## 🚀 Next Steps
+## Next Steps
 
 - Master Loops (`for`, `while`) - _Coming in a future `04_Loops` folder!_
 - Start my first Data Science projects (Pandas, NumPy).
